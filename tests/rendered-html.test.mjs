@@ -173,7 +173,7 @@ test("recruiter sees relevant work before background sections", () => {
   assert.ok(html.indexOf('id="work"') < html.indexOf('id="experience"'));
   assert.ok(html.indexOf('id="experience"') < html.indexOf('id="profile"'));
   assert.match(html, /<nav[^>]*>\s*<a href="#work">Work<\/a>/);
-  assert.match(html, /I build BI and data tools around operational questions\./);
+  assert.match(html, /I build AI-powered applications and data-driven solutions\./);
 });
 
 test("project claims carry current test evidence and caveats", () => {
@@ -195,9 +195,9 @@ test("capabilities and contact prioritise evidence and accessibility", () => {
 test("generated homepage keeps React positioning and does not list preferred job cities", () => {
   const source = readFileSync(new URL("../app/page.tsx", import.meta.url), "utf8");
   for (const fact of [
-    "DATA ANALYST · BUSINESS INTELLIGENCE · APPLIED AI",
-    "I studied full-stack web development and trained in municipal operations monitoring. I now use Power BI, Python and web engineering to examine SLA risk, explain model trade-offs and build dependable user flows.",
-    "I’m interested in data analytics, business intelligence and applied AI opportunities that combine technical work with operational questions. Email or LinkedIn is the best way to reach me.",
+    "APPLIED AI · DATA ENGINEERING · FULL-STACK DEVELOPMENT",
+    "I’m a Full-Stack Web Development graduate exploring Applied AI and Data Engineering through practical projects. I combine Python, machine learning, SQL and web engineering to build useful applications and data-driven solutions.",
+    "I’m interested in Applied AI, data engineering and AI product development opportunities where software, data and intelligent systems come together. Email or LinkedIn is the best way to reach me.",
   ]) {
     assert.ok(source.includes(fact), "React source missing: " + fact);
     assert.ok(html.includes(fact), "Exported homepage missing: " + fact);
