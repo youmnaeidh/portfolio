@@ -1,22 +1,22 @@
-# Yomna Alhejaili — Data & Business Intelligence Portfolio
+# Yomna Alhejaili — Applied AI & Data Engineering Portfolio
 
 [View the live portfolio](https://youmnaeidh.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/yomna-alhejaili-0b3991216) · [Email](mailto:youmnaeidh@gmail.com)
 
-A responsive portfolio of operations-led data analytics, business intelligence, responsible applied AI, and full-stack engineering. Selected work leads the page, supported by evaluation trade-offs and release evidence.
+A responsive portfolio focused on Applied AI, data solutions and full-stack software engineering. Selected projects document implementation choices, model evaluation trade-offs, testing evidence and limitations.
 
 ![Portfolio social preview](./og.png)
 
 ## Professional focus
 
-I am a Full-Stack Web Development diploma graduate from Taibah University with practical experience in municipal operations monitoring. I use my technical foundation to organize data, build meaningful reporting, track performance, and communicate operational insights clearly.
+I am a Full-Stack Web Development diploma graduate from Taibah University with practical experience in municipal operations monitoring. I use this foundation to explore Applied AI, build data-driven applications, and connect software engineering with practical operational problems.
 
 I am targeting entry-level opportunities in:
 
-- Data and Business Intelligence Analysis
-- Reporting, KPI, and Performance Analysis
-- Operations Analytics and Data Quality
-- Junior Business Analysis and PMO
-- Technology-enabled consulting and digital transformation
+- Applied AI and AI application development
+- Data engineering and data-focused software development
+- AI product development
+- Full-stack engineering for data- and AI-powered products
+- Technical roles connecting software, data and operations
 
 ## Selected work
 
@@ -106,7 +106,7 @@ changes to a second HTML copy.
 
 ## Contact
 
-**Yomna Alhejaili** — Junior Data & Business Intelligence Analyst, Saudi Arabia
+**Yomna Alhejaili** — Applied AI & Data Engineering, Saudi Arabia
 
 - [Portfolio](https://youmnaeidh.github.io/portfolio/)
 - [LinkedIn](https://www.linkedin.com/in/yomna-alhejaili-0b3991216)

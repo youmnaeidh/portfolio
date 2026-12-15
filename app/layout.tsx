@@ -14,14 +14,14 @@ const fraunces = Fraunces({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://youmnaeidh.github.io/portfolio/"),
-  title: "Yomna Alhejaili | Data & BI Portfolio",
+  title: "Yomna Alhejaili | Applied AI & Data Engineering",
   alternates: { canonical: "https://youmnaeidh.github.io/portfolio/" },
-  description: "Yomna Alhejaili builds data analytics, BI, and applied AI case studies grounded in operations and full-stack engineering.",
+  description: "Yomna Alhejaili explores Applied AI, data engineering and full-stack development through practical software and machine-learning projects.",
   openGraph: {
-    title: "Yomna Alhejaili | Data, BI & Applied AI Portfolio",
-    description: "Selected work in data analytics, business intelligence, applied AI, and operations.",
+    title: "Yomna Alhejaili | Applied AI, Data & Software",
+    description: "Selected projects in applied AI, machine learning, data solutions and full-stack software engineering.",
     type: "website",
-    images: [{ url: "https://youmnaeidh.github.io/portfolio/og.png", width: 1736, height: 906, alt: "Yomna Alhejaili — Data, BI, Applied AI and Operations" }],
+    images: [{ url: "https://youmnaeidh.github.io/portfolio/og.png", width: 1736, height: 906, alt: "Yomna Alhejaili — Applied AI, Data Engineering and Software" }],
   },
   twitter: {
     card: "summary_large_image",
