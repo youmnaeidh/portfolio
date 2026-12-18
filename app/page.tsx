@@ -5,24 +5,24 @@ import { useEffect, useRef, useState } from "react";
 const content = {
   en: {
     name: "Yomna Alhejaili",
-    role: "Applied AI & Data Engineering",
+    role: "Data Analytics, Business Intelligence & Applied AI",
     nav: ["Work", "Experience", "Profile", "Capabilities"],
-    eyebrow: "APPLIED AI · DATA ENGINEERING · FULL-STACK DEVELOPMENT",
-    lead: "I build AI-powered applications and data-driven solutions.",
-    intro: "I’m a Full-Stack Web Development graduate exploring Applied AI and Data Engineering through practical projects. I combine Python, machine learning, SQL and web engineering to build useful applications and data-driven solutions.",
+    eyebrow: "DATA ANALYTICS · BUSINESS INTELLIGENCE · APPLIED AI",
+    lead: "Which service requests need attention first?",
+    intro: "That question led me from municipal operations to building a Power BI dashboard and a Python model for spotting delays. I’m an AWS Certified AI Practitioner with a background in full-stack development.",
     workCta: "View selected work",
     proof: [
       ["Applied AI case study", "30K synthetic service reports"],
       ["Model evaluation", "6,057 resolved test reports"],
       ["Software engineering", "89 release tests on EventBoard"],
     ],
-    profileKicker: "Profile", profileTitle: "Building across AI, data and software.",
+    profileKicker: "Profile", profileTitle: "From service requests to analysis.",
     profileBody: ["My diploma at Taibah University taught me how frontends, APIs and databases fit together. Training in Al Madinah Region Municipality’s operations monitoring center taught me to understand the service workflow before deciding what to measure.", "In independent projects, I pay attention to metric definitions, when each ML input becomes available and what it would cost a team to act on a prediction. Those details matter as much as the dashboard or model itself."],
-    focus: "Career direction", focusText: "Applied AI, data engineering and AI product development, with a foundation in full-stack software and operational analytics.",
+    focus: "Career direction", focusText: "I’m focused on data analytics, business intelligence and applied AI, especially where teams need to prioritise work and track service quality.",
     experienceKicker: "Experience", experienceTitle: "Inside municipal operations.",
-    expRole: "General Services Monitor (Trainee)", expSub: "Municipal Operations Monitoring & Reporting",
+    expRole: "General Services Monitor (Trainee)", expSub: "Operations Monitoring Center · Tamheer Program",
     expOrg: "Al Madinah Region Municipality", expDate: "Oct 2025 — Apr 2026",
-    expPoints: ["Prepared operational reports and maintained structured records for service monitoring and follow-up.", "Used Mumtathil and AutoMax to review service-report status and track progress through the municipal workflow.", "Followed open, in-progress, closed and overdue reports against service timelines and inspector assignments.", "Used that workflow experience to design a separate BI case study with entirely synthetic service reports."],
+    expPoints: ["Tracked service requests in Mumtathil and AutoMax, checking urgent and overdue cases against SLA deadlines.", "Assigned requests to inspectors and followed up with field teams until closure.", "Prepared daily reports showing open, in-progress and closed requests for the operations team."],
     workKicker: "Selected work", workTitle: "Selected projects and technical evidence.",
     workIntro: "One project examines SLA risk and municipal workloads; the other builds an event-booking platform. Both document the decisions, tests and limitations behind the result.",
     caseLabel: "Case study", featured: "Featured",
@@ -46,7 +46,7 @@ const content = {
     ],
     educationKicker: "Education", educationTitle: "Full-Stack Web Development", educationMeta: "Intermediate Diploma · Taibah University · 2024",
     educationBody: "The program covered frontend and backend development, programming, databases and the process of building and delivering working web applications.",
-    contactKicker: "Contact", contactTitle: "Let’s talk about the work.", contactBody: "I’m interested in Applied AI, data engineering and AI product development opportunities where software, data and intelligent systems come together. Email or LinkedIn is the best way to reach me.",
+    contactKicker: "Contact", contactTitle: "Get in touch.", contactBody: "I’m available to start immediately in data analytics, business intelligence or applied AI. Reach me by email or LinkedIn.",
     email: "Send an email", linkedin: "LinkedIn", location: "Saudi Arabia", footer: "Independent case studies · Public source code"
   }
 };
@@ -138,6 +138,7 @@ export default function Home() {
           {t.nav.map((item, i) => <a key={item} onClick={() => setMenu(false)} href={'#' + ids[i]}>{item}</a>)}
         </nav>
         <div className="header-actions">
+          <a className="contact-shortcut" href="#contact" onClick={() => setMenu(false)}>Contact me <Arrow down /></a>
           <button className="menu-button" onClick={() => setMenu(!menu)} aria-expanded={menu} aria-controls="primary-navigation" aria-label={menu ? "Close menu" : "Open menu"}><i /><i /></button>
         </div>
       </header>
@@ -197,6 +198,14 @@ export default function Home() {
       <section className="section capabilities" id="capabilities">
         <p className="section-kicker">{t.capabilitiesKicker}</p><div className="cap-head"><h2>{t.capabilitiesTitle}</h2></div>
         <div className="cap-grid">{t.groups.map(g=><article key={g.title}><p>{g.title}</p><ul>{g.items.map(item=><li key={item}>{item}</li>)}</ul></article>)}</div>
+      </section>
+
+      <section className="section credentials" aria-labelledby="credentials-title">
+        <h2 className="section-kicker" id="credentials-title">Certifications and professional development</h2>
+        <div className="credential-list">
+          <article><h3>AWS Certified AI Practitioner</h3><p>Amazon Web Services · Dec 2026</p></article>
+          <article><h3>McKinsey.org Forward Program</h3><p>Professional development · Dec 2026</p></article>
+        </div>
       </section>
 
       <section className="section education"><p className="section-kicker">{t.educationKicker}</p><div className="education-row"><div><h2>{t.educationTitle}</h2><p className="edu-meta">{t.educationMeta}</p></div><p>{t.educationBody}</p></div></section>

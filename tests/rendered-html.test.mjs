@@ -58,6 +58,9 @@ test("the Madinah case study preserves original evidence and revised trade-offs"
   assert.ok(existsSync(caseStudyUrl));
   const caseStudy = readFileSync(caseStudyUrl, "utf8");
   assert.match(caseStudy, /Madinah Operations Intelligence/);
+  assert.match(caseStudy, /Business recommendations/);
+  assert.match(caseStudy, /all 39 flagged at a risk score of 0\.40/);
+  assert.match(caseStudy, /evaluation threshold of 0\.24/);
   assert.match(caseStudy, /30,000/);
   assert.match(caseStudy, /synthetic data/i);
   assert.doesNotMatch(caseStudy, /technical review \(PR #1\)|merged into main on/, "Avoid implementation timelines in case-study copy");
@@ -173,7 +176,7 @@ test("recruiter sees relevant work before background sections", () => {
   assert.ok(html.indexOf('id="work"') < html.indexOf('id="experience"'));
   assert.ok(html.indexOf('id="experience"') < html.indexOf('id="profile"'));
   assert.match(html, /<nav[^>]*>\s*<a href="#work">Work<\/a>/);
-  assert.match(html, /I build AI-powered applications and data-driven solutions\./);
+  assert.match(html, /Which service requests need attention first\?/);
 });
 
 test("project claims carry current test evidence and caveats", () => {
@@ -187,6 +190,10 @@ test("project claims carry current test evidence and caveats", () => {
 
 test("capabilities and contact prioritise evidence and accessibility", () => {
   assert.match(html, /Skills demonstrated through projects/);
+  assert.match(html, /href="#contact"[^>]*>Contact me/);
+  assert.match(html, /id="contact"/);
+  assert.match(html, /AWS Certified AI Practitioner/);
+  assert.match(html, /McKinsey\.org Forward Program/);
   assert.doesNotMatch(html, /Very good|Foundation<\/span>|class="level l[012]"/);
   assert.match(html, /href="mailto:youmnaeidh@gmail\.com\?subject=Portfolio%20Inquiry"/);
   assert.doesNotMatch(html, /mail\.google\.com\/mail/);
@@ -195,9 +202,9 @@ test("capabilities and contact prioritise evidence and accessibility", () => {
 test("generated homepage keeps React positioning and does not list preferred job cities", () => {
   const source = readFileSync(new URL("../app/page.tsx", import.meta.url), "utf8");
   for (const fact of [
-    "APPLIED AI · DATA ENGINEERING · FULL-STACK DEVELOPMENT",
-    "I’m a Full-Stack Web Development graduate exploring Applied AI and Data Engineering through practical projects. I combine Python, machine learning, SQL and web engineering to build useful applications and data-driven solutions.",
-    "I’m interested in Applied AI, data engineering and AI product development opportunities where software, data and intelligent systems come together. Email or LinkedIn is the best way to reach me.",
+    "DATA ANALYTICS · BUSINESS INTELLIGENCE · APPLIED AI",
+    "That question led me from municipal operations to building a Power BI dashboard and a Python model for spotting delays. I’m an AWS Certified AI Practitioner with a background in full-stack development.",
+    "I’m available to start immediately in data analytics, business intelligence or applied AI. Reach me by email or LinkedIn.",
   ]) {
     assert.ok(source.includes(fact), "React source missing: " + fact);
     assert.ok(html.includes(fact), "Exported homepage missing: " + fact);

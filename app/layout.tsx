@@ -14,19 +14,19 @@ const fraunces = Fraunces({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://youmnaeidh.github.io/portfolio/"),
-  title: "Yomna Alhejaili | Applied AI & Data Engineering",
+  title: "Yomna Alhejaili | Data Analytics, Business Intelligence & Applied AI",
   alternates: { canonical: "https://youmnaeidh.github.io/portfolio/" },
-  description: "Yomna Alhejaili explores Applied AI, data engineering and full-stack development through practical software and machine-learning projects.",
+  description: "Explore Yomna Alhejaili’s Power BI dashboards, SLA risk analysis and Arabic event discovery platform, with model results and source code.",
   openGraph: {
-    title: "Yomna Alhejaili | Applied AI, Data & Software",
-    description: "Selected projects in applied AI, machine learning, data solutions and full-stack software engineering.",
+    title: "Yomna Alhejaili | Data Analytics, Business Intelligence & Applied AI",
+    description: "Explore Yomna Alhejaili’s Power BI dashboards, SLA risk analysis and Arabic event discovery platform, with model results and source code.",
     type: "website",
-    images: [{ url: "https://youmnaeidh.github.io/portfolio/og.png", width: 1736, height: 906, alt: "Yomna Alhejaili — Applied AI, Data Engineering and Software" }],
+    images: [{ url: "https://youmnaeidh.github.io/portfolio/og.png", width: 1736, height: 906, alt: "Yomna Alhejaili — Data Analytics, Business Intelligence & Applied AI" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Yomna Alhejaili | Data, BI & Applied AI Portfolio",
-    description: "Selected work in data analytics, business intelligence, applied AI, and operations.",
+    title: "Yomna Alhejaili | Data Analytics, Business Intelligence & Applied AI",
+    description: "Explore Yomna Alhejaili’s Power BI dashboards, SLA risk analysis and Arabic event discovery platform, with model results and source code.",
     images: ["https://youmnaeidh.github.io/portfolio/og.png"],
   },
   icons: {
