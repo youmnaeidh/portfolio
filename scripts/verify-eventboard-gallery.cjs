@@ -43,7 +43,9 @@ const assert = require('node:assert/strict');
         assert(workCta && cvCta, 'Mobile hero must show work and CV actions');
         assert(cvCta.y + cvCta.height < 900, 'Mobile CV action must be reachable near the first fold at ' + width + 'px');
       }
-      assert(await page.locator('.eyebrow').innerText() === 'DATA ANALYST · BUSINESS INTELLIGENCE · APPLIED AI');
+      assert(await page.locator('.eyebrow').innerText() === 'DATA ANALYTICS · BUSINESS INTELLIGENCE · APPLIED AI');
+      assert(await page.locator('.contact-shortcut[href="#contact"]').isVisible());
+      assert.equal(await page.locator('.credential-list article').count(), 2);
       const faviconHrefs = await page.locator('head link[rel="icon"], head link[rel="shortcut icon"]').evaluateAll(links => links.map(link => link.getAttribute('href')));
       assert(faviconHrefs.length > 0, 'Portfolio favicon must exist');
       assert(faviconHrefs.every(href => href === '/portfolio/favicon.svg'), 'Every favicon link must use the GitHub Pages base path');
@@ -111,6 +113,7 @@ const assert = require('node:assert/strict');
       assert.equal(await page.title(), 'Madinah Operations Intelligence — Case Study | Yomna Alhejaili');
       assert(await page.getByRole('heading', { name: 'Better recall. More noise.' }).isVisible());
       assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), 'No case-study page overflow at ' + width + 'px');
+      assert.equal(await page.locator('.recommendations article').count(), 3);
       const statusFontSize = await page.locator('.receipt .status').evaluate(el => parseFloat(getComputedStyle(el).fontSize));
       assert(statusFontSize >= 13 && statusFontSize <= 16, 'Case study source note must render as ordinary body copy at ' + width + 'px');
       assert(!/November 2026|PR #1|merged into main on/.test(await page.locator('.receipt .status').innerText()));
