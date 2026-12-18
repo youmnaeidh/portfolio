@@ -268,3 +268,22 @@ test("both case studies reuse the existing YA portfolio monogram", () => {
     assert.ok(!page.includes('class="wordmark" href="/portfolio/" aria-label="Back to portfolio">Yomna.</a>'));
   }
 });
+
+test("credential cards serve local artwork and only link to public Credly pages", () => {
+  const section = html.match(/<section[^>]+id="credentials"[^>]*>([\s\S]*?)<\/section>/)?.[1];
+  assert.ok(section);
+  for (const name of ["aws-ai-practitioner", "mckinsey-forward"]) {
+    assert.ok(section.includes('/portfolio/assets/badges/' + name + '.png'));
+    assert.ok(existsSync(new URL('../dist/client/assets/badges/' + name + '.png', import.meta.url)));
+  }
+  const links = [...section.matchAll(/href="([^"]+)"/g)].map(match => new URL(match[1]));
+  assert.deepEqual(links.map(link => link.href), [
+    "https://www.credly.com/badges/1be40954-dbdc-41a5-bfe4-76a2291e3d2e/linked_in_profile",
+    "https://www.credly.com/badges/9951fdec-2c9a-45c7-89d3-3036aeeeb555/linked_in_profile",
+  ]);
+  for (const link of links) {
+    assert.equal(link.origin, "https://www.credly.com");
+    assert.match(link.pathname, /^\/badges\/[a-f0-9-]{36}\/linked_in_profile$/);
+    assert.equal(link.search, "");
+  }
+});

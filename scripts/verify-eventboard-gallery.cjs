@@ -46,6 +46,14 @@ const assert = require('node:assert/strict');
       assert(await page.locator('.eyebrow').innerText() === 'DATA ANALYTICS · BUSINESS INTELLIGENCE · APPLIED AI');
       assert(await page.locator('.contact-shortcut[href="#contact"]').isVisible());
       assert.equal(await page.locator('.credential-list article').count(), 2);
+      const badgeLinks = page.locator('.credential-list a');
+      assert.equal(await badgeLinks.count(), 2);
+      for (const link of await badgeLinks.all()) {
+        const badge = link.locator('img');
+        await badge.evaluate(img => img.decode());
+        assert(await badge.evaluate(img => img.naturalWidth >= 100 && img.naturalHeight >= 100));
+        assert(await link.evaluate(a => a.scrollWidth <= a.clientWidth + 1), 'Badge text must fit its card');
+      }
       const faviconHrefs = await page.locator('head link[rel="icon"], head link[rel="shortcut icon"]').evaluateAll(links => links.map(link => link.getAttribute('href')));
       assert(faviconHrefs.length > 0, 'Portfolio favicon must exist');
       assert(faviconHrefs.every(href => href === '/portfolio/favicon.svg'), 'Every favicon link must use the GitHub Pages base path');
