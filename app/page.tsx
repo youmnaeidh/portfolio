@@ -200,11 +200,31 @@ export default function Home() {
         <div className="cap-grid">{t.groups.map(g=><article key={g.title}><p>{g.title}</p><ul>{g.items.map(item=><li key={item}>{item}</li>)}</ul></article>)}</div>
       </section>
 
-      <section className="section credentials" aria-labelledby="credentials-title">
-        <h2 className="section-kicker" id="credentials-title">Certifications and professional development</h2>
+      <section className="section credentials" id="credentials" aria-labelledby="credentials-title">
+        <h2 id="credentials-title">Certifications and badges.</h2>
         <div className="credential-list">
-          <article><h3>AWS Certified AI Practitioner</h3><p>Amazon Web Services · Dec 2026</p></article>
-          <article><h3>McKinsey.org Forward Program</h3><p>Professional development · Dec 2026</p></article>
+          <article>
+            <a className="credential" href="https://www.credly.com/badges/1be40954-dbdc-41a5-bfe4-76a2291e3d2e/linked_in_profile" target="_blank" rel="noopener noreferrer" aria-label="Verify on Credly — AWS Certified AI Practitioner (opens in a new tab)">
+              <img src="/portfolio/assets/badges/aws-ai-practitioner.png" width="144" height="144" alt="" decoding="async" />
+              <div>
+                <p className="credential-kind">Certification</p>
+                <h3>AWS Certified AI Practitioner</h3>
+                <time dateTime="2026-12-14">Issued 14 December 2026</time>
+                <span className="credential-link">Verify on Credly <Arrow /></span>
+              </div>
+            </a>
+          </article>
+          <article>
+            <a className="credential" href="https://www.credly.com/badges/9951fdec-2c9a-45c7-89d3-3036aeeeb555/linked_in_profile" target="_blank" rel="noopener noreferrer" aria-label="Verify on Credly — McKinsey.org Forward Program (opens in a new tab)">
+              <img src="/portfolio/assets/badges/mckinsey-forward.png" width="144" height="144" alt="" decoding="async" />
+              <div>
+                <p className="credential-kind">Professional development</p>
+                <h3>McKinsey.org Forward Program</h3>
+                <time dateTime="2026-12-07">Issued 7 December 2026</time>
+                <span className="credential-link">Verify on Credly <Arrow /></span>
+              </div>
+            </a>
+          </article>
         </div>
       </section>
 

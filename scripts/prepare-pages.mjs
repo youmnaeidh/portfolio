@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { cpSync, existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
+import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 
 // vinext exports the page at /, but GitHub Pages hosts this repository at
@@ -45,6 +45,22 @@ for (const entry of ["projects", "Yomna-Alhejaili-CV.pdf", "og.png", "public/fav
   const target = entry.startsWith("public/") ? entry.slice("public/".length) : entry;
   cpSync(from, join(output, target), { recursive: true });
 }
+// Keep the issuer artwork on the same origin as the rest of the portfolio.
+// Download only the two public badge designs, never a private earner link.
+const badgeDir = join(output, "assets", "badges");
+mkdirSync(badgeDir, { recursive: true });
+const badges = [
+  ["aws-ai-practitioner", "https://images.credly.com/size/340x340/images/4d4693bb-530e-4bca-9327-de07f3aa2348/image.png"],
+  ["mckinsey-forward", "https://images.credly.com/size/340x340/images/94f4180f-4139-4529-9cd1-c5ae95b12f5f/blob"],
+];
+await Promise.all(badges.map(async ([name, url]) => {
+  const response = await fetch(url, { signal: AbortSignal.timeout(20000) });
+  assert.ok(response.ok, name + " artwork failed to load: " + response.status);
+  const bytes = Buffer.from(await response.arrayBuffer());
+  assert.equal(bytes.subarray(0, 8).toString("hex"), "89504e470d0a1a0a", name + " must be PNG artwork");
+  writeFileSync(join(badgeDir, name + ".png"), bytes);
+}));
+
 writeFileSync(join(output, ".nojekyll"), "");
 
 const html = readFileSync(htmlFile, "utf8");
