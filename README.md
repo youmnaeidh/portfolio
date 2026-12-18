@@ -1,22 +1,17 @@
-# Yomna Alhejaili — Applied AI & Data Engineering Portfolio
+# Yomna Alhejaili — Data Analytics, Business Intelligence & Applied AI Portfolio
 
 [View the live portfolio](https://youmnaeidh.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/yomna-alhejaili-0b3991216) · [Email](mailto:youmnaeidh@gmail.com)
 
-A responsive portfolio focused on Applied AI, data solutions and full-stack software engineering. Selected projects document implementation choices, model evaluation trade-offs, testing evidence and limitations.
+My portfolio covers data analytics, business intelligence and applied AI. Selected projects document implementation choices, model evaluation trade-offs, testing evidence and limitations.
 
 ![Portfolio social preview](./og.png)
 
 ## Professional focus
 
-I am a Full-Stack Web Development diploma graduate from Taibah University with practical experience in municipal operations monitoring. I use this foundation to explore Applied AI, build data-driven applications, and connect software engineering with practical operational problems.
+I trained in municipal operations monitoring and hold a diploma in full-stack web development from Taibah University. I use Power BI, SQL and Python to explore service delays and the workload created by model alerts.
 
-I am targeting entry-level opportunities in:
-
-- Applied AI and AI application development
-- Data engineering and data-focused software development
-- AI product development
-- Full-stack engineering for data- and AI-powered products
-- Technical roles connecting software, data and operations
+- AWS Certified AI Practitioner · Amazon Web Services · December 2026
+- McKinsey.org Forward Program · Professional development · December 2026
 
 ## Selected work
 
@@ -106,7 +101,7 @@ changes to a second HTML copy.
 
 ## Contact
 
-**Yomna Alhejaili** — Applied AI & Data Engineering, Saudi Arabia
+**Yomna Alhejaili** — Data Analytics, Business Intelligence & Applied AI, Saudi Arabia
 
 - [Portfolio](https://youmnaeidh.github.io/portfolio/)
 - [LinkedIn](https://www.linkedin.com/in/yomna-alhejaili-0b3991216)
