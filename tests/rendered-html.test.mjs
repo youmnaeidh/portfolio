@@ -210,7 +210,7 @@ test("generated homepage keeps React positioning and does not list preferred job
   const source = readFileSync(new URL("../app/page.tsx", import.meta.url), "utf8");
   for (const fact of [
     "APPLIED AI · DATA ENGINEERING · FULL-STACK DEVELOPMENT",
-    "My work connects full-stack engineering, data workflows and applied AI. I bring hands-on experience in municipal operations monitoring, a full-stack development diploma, and the AWS Certified AI Practitioner credential.",
+    "I’m a Full-Stack Web Development diploma graduate and AWS Certified AI Practitioner. My independent projects combine application engineering, data preparation and machine learning, including an SLA-risk case study built with 30,000 synthetic service requests.",
     "I’m open to opportunities in applied AI, data engineering and full-stack development. Reach me by email or LinkedIn.",
   ]) {
     assert.ok(source.includes(fact), "React source missing: " + fact);
