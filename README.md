@@ -1,14 +1,18 @@
-# Yomna Alhejaili — Applied AI & Data Engineering Portfolio
+# Yomna Alhejaili — Applied AI & Data Solutions
 
 [View the live portfolio](https://youmnaeidh.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/yomna-alhejaili-0b3991216) · [Email](mailto:youmnaeidh@gmail.com)
 
-My portfolio focuses on applied AI and data engineering, supported by full-stack development. I’m a Full-Stack Web Development diploma graduate and AWS Certified AI Practitioner with independent projects combining application engineering, data preparation and machine learning, including an SLA-risk case study built with 30,000 synthetic service requests. Selected projects document implementation choices, model evaluation trade-offs, testing evidence and limitations.
+My portfolio focuses on building practical AI-powered applications and data solutions. I’m a Full-Stack Web Development diploma graduate and AWS Certified AI Practitioner. I combine Python, analytics, APIs and application engineering to turn operational questions into working, evidence-led solutions. The projects show two complementary strengths: evaluating operational risk with data and machine learning, and delivering an Arabic-first application with tested workflows and AI-assisted features.
 
 ![Portfolio social preview](./og.png)
 
-## Professional focus
+## Professional direction
 
-I trained in municipal operations monitoring and hold an intermediate diploma in Full-Stack Web Development from Taibah University. My projects combine application engineering, data preparation, SQL, Python and applied machine learning.
+**Applied AI & Data Solutions Developer**
+
+My current direction is applied AI and data solutions: preparing and evaluating data, integrating machine-learning capabilities, and building software that makes those capabilities useful. Full-stack development is the engineering foundation behind this work, rather than a separate professional direction.
+
+I hold an intermediate diploma in Full-Stack Web Development from Taibah University and completed training in a municipal operations monitoring center. That combination informs my interest in practical systems shaped by operational workflows.
 
 - AWS Certified AI Practitioner · Amazon Web Services · December 2026
 - McKinsey.org Forward Program · Professional development · December 2026
@@ -17,7 +21,7 @@ I trained in municipal operations monitoring and hold an intermediate diploma in
 
 ### Madinah Operations Intelligence
 
-An end-to-end Power BI and predictive analytics case study using **30,000 privacy-safe synthetic service reports**.
+A business intelligence and applied machine-learning case study using **30,000 privacy-safe synthetic service reports** to examine operational workload, SLA performance and risk prioritisation.
 
 **Tools:** Power BI, Power Query, DAX, Python, pandas, NumPy, and scikit-learn.
 
@@ -27,7 +31,7 @@ An end-to-end Power BI and predictive analytics case study using **30,000 privac
 
 ### EventBoard v2
 
-A full-stack Arabic events demo for Madinah with accounts, database-backed demo bookings, favorites, organizer analytics, hybrid recommendations, Arabic search, and synthetic-data registration forecasts.
+An independently rebuilt, Arabic-first event platform combining full-stack application engineering with AI-assisted discovery, hybrid recommendations, organizer analytics and demonstration bookings backed by PostgreSQL.
 
 **Tools:** React, TypeScript, Node/Express, PostgreSQL, Python/FastAPI, and scikit-learn. The frontend uses GitHub Pages; API and AI run on Render Free, with Neon Free PostgreSQL.
 
@@ -101,7 +105,7 @@ changes to a second HTML copy.
 
 ## Contact
 
-**Yomna Alhejaili** — Applied AI & Data Engineering, Saudi Arabia
+**Yomna Alhejaili** — Applied AI & Data Solutions Developer, Saudi Arabia
 
 - [Portfolio](https://youmnaeidh.github.io/portfolio/)
 - [LinkedIn](https://www.linkedin.com/in/yomna-alhejaili-0b3991216)

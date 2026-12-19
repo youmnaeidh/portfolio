@@ -176,12 +176,12 @@ test("recruiter sees relevant work before background sections", () => {
   assert.match(html, /class="skip-link" href="#main-content">Skip to content<\/a>/);
   assert.match(html, /id="main-content"/);
   const layout = readFileSync(new URL("../app/layout.tsx", import.meta.url), "utf8");
-  assert.match(layout, /title: "Yomna Alhejaili \| Applied AI & Data Engineering"/);
-  assert.match(layout, /description: "Yomna Alhejaili’s portfolio in applied AI and data engineering/);
+  assert.match(layout, /title: "Yomna Alhejaili \| Applied AI & Data Solutions"/);
+  assert.match(layout, /description: "Yomna Alhejaili builds practical AI-powered applications and data solutions/);
   assert.ok(html.indexOf('id="work"') < html.indexOf('id="experience"'));
   assert.ok(html.indexOf('id="experience"') < html.indexOf('id="profile"'));
   assert.match(html, /<nav[^>]*>\s*<a href="#work">Work<\/a>/);
-  assert.match(html, /I build data-informed software and applied AI solutions\./);
+  assert.match(html, /I build practical AI-powered applications and data solutions\./);
 });
 
 test("project claims carry current test evidence and caveats", () => {
@@ -196,7 +196,7 @@ test("project claims carry current test evidence and caveats", () => {
 });
 
 test("capabilities and contact prioritise evidence and accessibility", () => {
-  assert.match(html, /Skills demonstrated through projects/);
+  assert.match(html, /Skills demonstrated through project work/);
   assert.match(html, /href="#contact"[^>]*>Contact me/);
   assert.match(html, /id="contact"/);
   assert.match(html, /AWS Certified AI Practitioner/);
@@ -209,9 +209,9 @@ test("capabilities and contact prioritise evidence and accessibility", () => {
 test("generated homepage keeps React positioning and does not list preferred job cities", () => {
   const source = readFileSync(new URL("../app/page.tsx", import.meta.url), "utf8");
   for (const fact of [
-    "APPLIED AI · DATA ENGINEERING · FULL-STACK DEVELOPMENT",
-    "I’m a Full-Stack Web Development diploma graduate and AWS Certified AI Practitioner. My independent projects combine application engineering, data preparation and machine learning, including an SLA-risk case study built with 30,000 synthetic service requests.",
-    "I’m open to opportunities in applied AI, data engineering and full-stack development. Reach me by email or LinkedIn.",
+    "APPLIED AI · DATA SOLUTIONS · SOFTWARE ENGINEERING",
+    "I’m a Full-Stack Web Development diploma graduate and AWS Certified AI Practitioner. I combine Python, analytics, APIs and application development to turn operational questions into working, evidence-led solutions. My portfolio includes an SLA-risk case study using 30,000 synthetic service reports and an Arabic event platform with tested booking workflows and AI-assisted discovery.",
+    "I’m interested in early-career opportunities building applied AI and data solutions, AI-enabled applications and data-backed software. Reach me by email or LinkedIn.",
   ]) {
     assert.ok(source.includes(fact), "React source missing: " + fact);
     assert.ok(html.includes(fact), "Exported homepage missing: " + fact);
