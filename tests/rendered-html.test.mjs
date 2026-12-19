@@ -176,7 +176,7 @@ test("recruiter sees relevant work before background sections", () => {
   assert.ok(html.indexOf('id="work"') < html.indexOf('id="experience"'));
   assert.ok(html.indexOf('id="experience"') < html.indexOf('id="profile"'));
   assert.match(html, /<nav[^>]*>\s*<a href="#work">Work<\/a>/);
-  assert.match(html, /Which service requests need attention first\?/);
+  assert.match(html, /I build data-informed software and applied AI solutions\./);
 });
 
 test("project claims carry current test evidence and caveats", () => {
@@ -202,9 +202,9 @@ test("capabilities and contact prioritise evidence and accessibility", () => {
 test("generated homepage keeps React positioning and does not list preferred job cities", () => {
   const source = readFileSync(new URL("../app/page.tsx", import.meta.url), "utf8");
   for (const fact of [
-    "DATA ANALYTICS · BUSINESS INTELLIGENCE · APPLIED AI",
-    "That question led me from municipal operations to building a Power BI dashboard and a Python model for spotting delays. I’m an AWS Certified AI Practitioner with a background in full-stack development.",
-    "I’m available to start immediately in data analytics, business intelligence or applied AI. Reach me by email or LinkedIn.",
+    "APPLIED AI · DATA ENGINEERING · FULL-STACK DEVELOPMENT",
+    "My work connects full-stack engineering, data workflows and applied AI. I bring hands-on experience in municipal operations monitoring, a full-stack development diploma, and the AWS Certified AI Practitioner credential.",
+    "I’m open to opportunities in applied AI, data engineering and full-stack development. Reach me by email or LinkedIn.",
   ]) {
     assert.ok(source.includes(fact), "React source missing: " + fact);
     assert.ok(html.includes(fact), "Exported homepage missing: " + fact);
