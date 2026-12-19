@@ -131,7 +131,9 @@ export default function Home() {
   const ids = ["work", "experience", "profile", "capabilities"];
 
   return (
-    <a className="skip-link" href="#main-content">Skip to content</a>\n    <main className="english" id="main-content">
+    <>
+      <a className="skip-link" href="#main-content">Skip to content</a>
+      <main className="english" id="main-content">
       <header className="site-header">
         <a className="wordmark" href="#top" aria-label={t.name}>YA</a>
         <nav id="primary-navigation" className={menu ? "open" : ""} aria-label="Primary navigation">
@@ -235,7 +237,8 @@ export default function Home() {
           <div className="contact-links"><a href="mailto:youmnaeidh@gmail.com?subject=Portfolio%20Inquiry">{t.email}<Arrow /></a><a href="https://www.linkedin.com/in/yomna-alhejaili-0b3991216" target="_blank" rel="noreferrer">{t.linkedin}<Arrow /></a><a href="https://github.com/youmnaeidh" target="_blank" rel="noopener noreferrer">GitHub<Arrow /></a><a href="/portfolio/Yomna-Alhejaili-CV.pdf" download>Download CV <span>↓</span></a><span>{t.location}</span></div>
         </div><div className="footer-line"><span>© {new Date().getFullYear()} {t.name}</span><span>{t.footer}</span><a href="#top">↑</a></div>
       </footer>
-    </main>
+      </main>
+    </>
   );
 }
 
