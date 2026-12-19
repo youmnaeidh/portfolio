@@ -43,7 +43,7 @@ const assert = require('node:assert/strict');
         assert(workCta && cvCta, 'Mobile hero must show work and CV actions');
         assert(cvCta.y + cvCta.height < 900, 'Mobile CV action must be reachable near the first fold at ' + width + 'px');
       }
-      assert(await page.locator('.eyebrow').innerText() === 'APPLIED AI · DATA ENGINEERING · FULL-STACK DEVELOPMENT');
+      assert(await page.locator('.eyebrow').innerText() === 'APPLIED AI · DATA SOLUTIONS · SOFTWARE ENGINEERING');
       assert(await page.locator('.contact-shortcut[href="#contact"]').isVisible());
       assert.equal(await page.locator('.credential-list article').count(), 2);
       const badgeLinks = page.locator('.credential-list a');
