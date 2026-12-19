@@ -1,14 +1,14 @@
-# Yomna Alhejaili — Data Analytics, Business Intelligence & Applied AI Portfolio
+# Yomna Alhejaili — Applied AI & Data Engineering Portfolio
 
 [View the live portfolio](https://youmnaeidh.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/yomna-alhejaili-0b3991216) · [Email](mailto:youmnaeidh@gmail.com)
 
-My portfolio covers data analytics, business intelligence and applied AI. Selected projects document implementation choices, model evaluation trade-offs, testing evidence and limitations.
+My portfolio focuses on applied AI and data engineering, supported by full-stack development experience. Selected projects document implementation choices, model evaluation trade-offs, testing evidence and limitations.
 
 ![Portfolio social preview](./og.png)
 
 ## Professional focus
 
-I trained in municipal operations monitoring and hold a diploma in full-stack web development from Taibah University. I use Power BI, SQL and Python to explore service delays and the workload created by model alerts.
+I trained in municipal operations monitoring and hold an intermediate diploma in Full-Stack Web Development from Taibah University. My projects combine application engineering, data preparation, SQL, Python and applied machine learning.
 
 - AWS Certified AI Practitioner · Amazon Web Services · December 2026
 - McKinsey.org Forward Program · Professional development · December 2026
@@ -101,7 +101,7 @@ changes to a second HTML copy.
 
 ## Contact
 
-**Yomna Alhejaili** — Data Analytics, Business Intelligence & Applied AI, Saudi Arabia
+**Yomna Alhejaili** — Applied AI & Data Engineering, Saudi Arabia
 
 - [Portfolio](https://youmnaeidh.github.io/portfolio/)
 - [LinkedIn](https://www.linkedin.com/in/yomna-alhejaili-0b3991216)
