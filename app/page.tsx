@@ -9,7 +9,7 @@ const content = {
     nav: ["Work", "Experience", "Profile", "Capabilities"],
     eyebrow: "APPLIED AI · DATA ENGINEERING · FULL-STACK DEVELOPMENT",
     lead: "I build data-informed software and applied AI solutions.",
-    intro: "My work connects full-stack engineering, data workflows and applied AI. I bring hands-on experience in municipal operations monitoring, a full-stack development diploma, and the AWS Certified AI Practitioner credential.",
+    intro: "I’m a Full-Stack Web Development diploma graduate and AWS Certified AI Practitioner. My independent projects combine application engineering, data preparation and machine learning, including an SLA-risk case study built with 30,000 synthetic service requests.",
     workCta: "View selected work",
     proof: [
       ["Applied AI case study", "30K synthetic service reports"],
