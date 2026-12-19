@@ -2,7 +2,7 @@
 
 [View the live portfolio](https://youmnaeidh.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/yomna-alhejaili-0b3991216) · [Email](mailto:youmnaeidh@gmail.com)
 
-My portfolio focuses on applied AI and data engineering, supported by full-stack development experience. Selected projects document implementation choices, model evaluation trade-offs, testing evidence and limitations.
+My portfolio focuses on applied AI and data engineering, supported by full-stack development. I’m a Full-Stack Web Development diploma graduate and AWS Certified AI Practitioner with independent projects combining application engineering, data preparation and machine learning, including an SLA-risk case study built with 30,000 synthetic service requests. Selected projects document implementation choices, model evaluation trade-offs, testing evidence and limitations.
 
 ![Portfolio social preview](./og.png)
 
