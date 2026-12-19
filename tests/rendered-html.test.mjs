@@ -173,6 +173,11 @@ test("JavaScript dependency preloads stay under the /portfolio/ base path", () =
 });
 
 test("recruiter sees relevant work before background sections", () => {
+  assert.match(html, /class="skip-link" href="#main-content">Skip to content<\/a>/);
+  assert.match(html, /id="main-content"/);
+  const layout = readFileSync(new URL("../app/layout.tsx", import.meta.url), "utf8");
+  assert.match(layout, /title: "Yomna Alhejaili \| Applied AI & Data Engineering"/);
+  assert.match(layout, /description: "Yomna Alhejaili’s portfolio in applied AI and data engineering/);
   assert.ok(html.indexOf('id="work"') < html.indexOf('id="experience"'));
   assert.ok(html.indexOf('id="experience"') < html.indexOf('id="profile"'));
   assert.match(html, /<nav[^>]*>\s*<a href="#work">Work<\/a>/);
