@@ -14,19 +14,19 @@ const fraunces = Fraunces({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://youmnaeidh.github.io/portfolio/"),
-  title: "Yomna Alhejaili | Data Analytics, Business Intelligence & Applied AI",
+  title: "Yomna Alhejaili | Applied AI & Data Engineering",
   alternates: { canonical: "https://youmnaeidh.github.io/portfolio/" },
-  description: "Explore Yomna Alhejaili’s Power BI dashboards, SLA risk analysis and Arabic event discovery platform, with model results and source code.",
+  description: "Yomna Alhejaili’s portfolio in applied AI and data engineering, featuring full-stack applications, data-driven case studies, model evaluation and technical evidence.",
   openGraph: {
-    title: "Yomna Alhejaili | Data Analytics, Business Intelligence & Applied AI",
-    description: "Explore Yomna Alhejaili’s Power BI dashboards, SLA risk analysis and Arabic event discovery platform, with model results and source code.",
+    title: "Yomna Alhejaili | Applied AI & Data Engineering",
+    description: "Yomna Alhejaili’s portfolio in applied AI and data engineering, featuring full-stack applications, data-driven case studies, model evaluation and technical evidence.",
     type: "website",
-    images: [{ url: "https://youmnaeidh.github.io/portfolio/og.png", width: 1736, height: 906, alt: "Yomna Alhejaili — Data Analytics, Business Intelligence & Applied AI" }],
+    images: [{ url: "https://youmnaeidh.github.io/portfolio/og.png", width: 1736, height: 906, alt: "Yomna Alhejaili — Applied AI & Data Engineering" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Yomna Alhejaili | Data Analytics, Business Intelligence & Applied AI",
-    description: "Explore Yomna Alhejaili’s Power BI dashboards, SLA risk analysis and Arabic event discovery platform, with model results and source code.",
+    title: "Yomna Alhejaili | Applied AI & Data Engineering",
+    description: "Yomna Alhejaili’s portfolio in applied AI and data engineering, featuring full-stack applications, data-driven case studies, model evaluation and technical evidence.",
     images: ["https://youmnaeidh.github.io/portfolio/og.png"],
   },
   icons: {
