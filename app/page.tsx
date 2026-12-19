@@ -5,20 +5,20 @@ import { useEffect, useRef, useState } from "react";
 const content = {
   en: {
     name: "Yomna Alhejaili",
-    role: "Data Analytics, Business Intelligence & Applied AI",
+    role: "Applied AI & Data Engineering",
     nav: ["Work", "Experience", "Profile", "Capabilities"],
-    eyebrow: "DATA ANALYTICS · BUSINESS INTELLIGENCE · APPLIED AI",
-    lead: "Which service requests need attention first?",
-    intro: "That question led me from municipal operations to building a Power BI dashboard and a Python model for spotting delays. I’m an AWS Certified AI Practitioner with a background in full-stack development.",
+    eyebrow: "APPLIED AI · DATA ENGINEERING · FULL-STACK DEVELOPMENT",
+    lead: "I build data-informed software and applied AI solutions.",
+    intro: "My work connects full-stack engineering, data workflows and applied AI. I bring hands-on experience in municipal operations monitoring, a full-stack development diploma, and the AWS Certified AI Practitioner credential.",
     workCta: "View selected work",
     proof: [
       ["Applied AI case study", "30K synthetic service reports"],
       ["Model evaluation", "6,057 resolved test reports"],
       ["Software engineering", "89 release tests on EventBoard"],
     ],
-    profileKicker: "Profile", profileTitle: "From service requests to analysis.",
-    profileBody: ["My diploma at Taibah University taught me how frontends, APIs and databases fit together. Training in Al Madinah Region Municipality’s operations monitoring center taught me to understand the service workflow before deciding what to measure.", "In independent projects, I pay attention to metric definitions, when each ML input becomes available and what it would cost a team to act on a prediction. Those details matter as much as the dashboard or model itself."],
-    focus: "Career direction", focusText: "I’m focused on data analytics, business intelligence and applied AI, especially where teams need to prioritise work and track service quality.",
+    profileKicker: "Profile", profileTitle: "Engineering useful answers from data.",
+    profileBody: ["My diploma in Full-Stack Web Development at Taibah University gave me a foundation in frontend and backend systems, APIs and databases. Training in Al Madinah Region Municipality’s operations monitoring center showed me how operational workflows shape the data teams rely on.", "In my independent projects, I work across application development, data preparation and applied machine learning. I focus on traceable inputs, time-aware evaluation, clear technical documentation and the operational cost of acting on model outputs."],
+    focus: "Technical direction", focusText: "I’m developing toward applied AI and data engineering: building reliable data-backed applications, integrating ML capabilities and making model outputs useful to people making decisions.",
     experienceKicker: "Experience", experienceTitle: "Inside municipal operations.",
     expRole: "General Services Monitor (Trainee)", expSub: "Operations Monitoring Center · Tamheer Program",
     expOrg: "Al Madinah Region Municipality", expDate: "Oct 2025 — Apr 2026",
@@ -39,14 +39,14 @@ const content = {
     eventNote: "Events and bookings are demonstration data; tickets are not real reservations. Release checks cover the API, browser and AI flows, but do not establish production-scale reliability.",
     capabilitiesKicker: "Capabilities", capabilitiesTitle: "Skills demonstrated through projects.",
     groups: [
-      {title:"Data & analytics", items:["SQL and PostgreSQL","Power BI, DAX and Power Query","KPI and SLA measurement","Data validation and quality"]},
-      {title:"Applied AI & machine learning", items:["Python and scikit-learn","Predictive modelling","Time-based model evaluation","Precision–recall trade-offs"]},
+      {title:"Data engineering & analytics", items:["SQL and PostgreSQL","Data preparation and validation","Power BI, DAX and Power Query","KPI and SLA measurement"]},
+      {title:"Applied AI & machine learning", items:["Python and scikit-learn","ML integration through APIs","Time-based model evaluation","Precision–recall trade-offs"]},
       {title:"Software engineering", items:["React and TypeScript","Node.js and Express","FastAPI and API integration","Testing and CI workflows"]},
       {title:"Product & delivery", items:["AI-powered product features","Arabic-first application development","Technical documentation","GitHub Actions and release checks"]},
     ],
     educationKicker: "Education", educationTitle: "Full-Stack Web Development", educationMeta: "Intermediate Diploma · Taibah University · 2024",
     educationBody: "The program covered frontend and backend development, programming, databases and the process of building and delivering working web applications.",
-    contactKicker: "Contact", contactTitle: "Get in touch.", contactBody: "I’m available to start immediately in data analytics, business intelligence or applied AI. Reach me by email or LinkedIn.",
+    contactKicker: "Contact", contactTitle: "Get in touch.", contactBody: "I’m open to opportunities in applied AI, data engineering and full-stack development. Reach me by email or LinkedIn.",
     email: "Send an email", linkedin: "LinkedIn", location: "Saudi Arabia", footer: "Independent case studies · Public source code"
   }
 };
@@ -131,7 +131,7 @@ export default function Home() {
   const ids = ["work", "experience", "profile", "capabilities"];
 
   return (
-    <main className="english">
+    <a className="skip-link" href="#main-content">Skip to content</a>\n    <main className="english" id="main-content">
       <header className="site-header">
         <a className="wordmark" href="#top" aria-label={t.name}>YA</a>
         <nav id="primary-navigation" className={menu ? "open" : ""} aria-label="Primary navigation">
@@ -139,7 +139,7 @@ export default function Home() {
         </nav>
         <div className="header-actions">
           <a className="contact-shortcut" href="#contact" onClick={() => setMenu(false)}>Contact me <Arrow down /></a>
-          <button className="menu-button" onClick={() => setMenu(!menu)} aria-expanded={menu} aria-controls="primary-navigation" aria-label={menu ? "Close menu" : "Open menu"}><i /><i /></button>
+          <button type="button" className="menu-button" onClick={() => setMenu(!menu)} aria-expanded={menu} aria-controls="primary-navigation" aria-label={menu ? "Close menu" : "Open menu"}><i /><i /></button>
         </div>
       </header>
 
