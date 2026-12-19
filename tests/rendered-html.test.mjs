@@ -191,6 +191,8 @@ test("project claims carry current test evidence and caveats", () => {
   assert.doesNotMatch(html, /69\.3%/);
   assert.match(html, /not an official municipal system/);
   assert.match(html, /tickets are not real reservations/);
+  assert.match(html, /645 records whose outcome labels were unavailable at their original cohort cutoffs/);
+  assert.doesNotMatch(html, /corrected 645 labels|corrected 645 outcome labels/i);
 });
 
 test("capabilities and contact prioritise evidence and accessibility", () => {
