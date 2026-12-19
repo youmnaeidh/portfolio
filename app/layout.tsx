@@ -21,12 +21,12 @@ export const metadata: Metadata = {
     title: "Yomna Alhejaili | Applied AI & Data Solutions",
     description: "Yomna Alhejaili builds practical AI-powered applications and data solutions, combining Python, analytics, APIs and software engineering.",
     type: "website",
-    images: [{ url: "https://youmnaeidh.github.io/portfolio/og.png", width: 1736, height: 906, alt: "Yomna Alhejaili — Applied AI & Data Engineering" }],
+    images: [{ url: "https://youmnaeidh.github.io/portfolio/og.png", width: 1736, height: 906, alt: "Yomna Alhejaili — Applied AI & Data Solutions" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Yomna Alhejaili | Applied AI & Data Engineering",
-    description: "Yomna Alhejaili’s portfolio in applied AI and data engineering, featuring full-stack applications, data-driven case studies, model evaluation and technical evidence.",
+    title: "Yomna Alhejaili | Applied AI & Data Solutions",
+    description: "Yomna Alhejaili builds practical AI-powered applications and data solutions, combining Python, analytics, APIs and software engineering.",
     images: ["https://youmnaeidh.github.io/portfolio/og.png"],
   },
   icons: {
