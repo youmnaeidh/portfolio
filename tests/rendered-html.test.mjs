@@ -196,7 +196,7 @@ test("project claims carry current test evidence and caveats", () => {
 });
 
 test("capabilities and contact prioritise evidence and accessibility", () => {
-  assert.match(html, /Skills demonstrated through projects/);
+  assert.match(html, /Skills demonstrated through project work/);
   assert.match(html, /href="#contact"[^>]*>Contact me/);
   assert.match(html, /id="contact"/);
   assert.match(html, /AWS Certified AI Practitioner/);
