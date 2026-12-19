@@ -27,7 +27,7 @@ const content = {
     workIntro: "One project examines SLA risk and municipal workloads; the other builds an event-booking platform. Both document the decisions, tests and limitations behind the result.",
     caseLabel: "Case study", featured: "Featured",
     madinahTitle: "Madinah Operations Intelligence", madinahDesc: "A BI and ML case study using 30,000 synthetic municipal reports to examine service status, SLA deadlines, team capacity and which predicted breaches merit review.",
-    madinahAI: "I revised the evaluation after finding four capacity features that could not be verified at report creation and 645 labels unavailable at their original cutoffs. On the same 6,057 resolved test reports, recall rose from 76.6% to 85.3% while precision fell from 36.6% to 33.6%—148 more true positives, but 611 additional false alerts.",
+    madinahAI: "I revised the evaluation by excluding four capacity features whose availability at report creation could not be verified, and 645 records whose outcome labels were unavailable at their original cohort cutoffs. On the same 6,057 resolved test reports, recall rose from 76.6% to 85.3% while precision fell from 36.6% to 33.6%—148 more true positives, but 611 additional false alerts.",
     madinahStats: [["30K", "synthetic reports"], ["85.3%", "revised test recall"], ["33.6%", "revised test precision"]],
     madinahTags: ["Power BI", "Power Query", "DAX", "Python", "scikit-learn"],
     madinahNote: "Revised ROC-AUC: 0.6870. This is a retrospective experiment on synthetic data, not an official municipal system. The extra review workload still needs operational validation.",
@@ -39,7 +39,7 @@ const content = {
     eventNote: "Events and bookings are demonstration data; tickets are not real reservations. Release checks cover the API, browser and AI flows, but do not establish production-scale reliability.",
     capabilitiesKicker: "Capabilities", capabilitiesTitle: "Skills demonstrated through projects.",
     groups: [
-      {title:"Data engineering & analytics", items:["SQL and PostgreSQL","Data preparation and validation","Power BI, DAX and Power Query","KPI and SLA measurement"]},
+      {title:"Data foundations & analytics", items:["SQL and PostgreSQL","Data preparation and validation","Power BI, DAX and Power Query","KPI and SLA measurement"]},
       {title:"Applied AI & machine learning", items:["Python and scikit-learn","ML integration through APIs","Time-based model evaluation","Precision–recall trade-offs"]},
       {title:"Software engineering", items:["React and TypeScript","Node.js and Express","FastAPI and API integration","Testing and CI workflows"]},
       {title:"Product & delivery", items:["AI-powered product features","Arabic-first application development","Technical documentation","GitHub Actions and release checks"]},
